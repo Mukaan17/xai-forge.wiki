@@ -9,7 +9,7 @@
 - [[02-Getting-Started-Installation]] - Complete setup guide
 - [[03-Getting-Started-Configuration]] - Environment and security setup
 
-### User Guide
+### User Documentation
 - [[04-User-Guide]] - Complete walkthrough
 - [[05-User-FAQ]] - Common questions and answers
 
