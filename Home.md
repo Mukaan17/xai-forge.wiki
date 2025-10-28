@@ -36,7 +36,7 @@
 - [[23-Operations-Troubleshooting]] - Common issues and solutions
 - [[24-Operations-Monitoring]] - Application monitoring
 
-### Project Information
+### Project Management
 - [[25-Project-Status]] - Current development status
 - [[26-Project-Changelog]] - Version history
 - [[27-Project-Roadmap]] - Future enhancements
