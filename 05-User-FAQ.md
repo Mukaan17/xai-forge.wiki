@@ -2,7 +2,7 @@
 
 > 📘 **Source**: This wiki page compiles common questions and answers from across all project documentation
 
-**Navigation**: [[Home]] > [[User Guide]] > FAQ
+**Navigation**: [[Home]] > User Documentation > FAQ
 
 ## Table of Contents
 
