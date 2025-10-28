@@ -2,7 +2,11 @@
 
 > 📘 **Source**: This file provides complete instructions for setting up the XAI-Forge GitHub Wiki
 
+<<<<<<< HEAD
 **Navigation**: [[Home]] > Setup Instructions > WIKI_SETUP
+=======
+**Navigation**: [[Home]] > Reference & Resources > WIKI_SETUP
+>>>>>>> 70a562a (Sidebar links changed)
 
 ## Table of Contents
 
