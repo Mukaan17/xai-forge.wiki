@@ -41,7 +41,7 @@
 - [[26-Project-Changelog]] - Version history
 - [[27-Project-Roadmap]] - Future enhancements
 
-### Reference
+### Reference & Resources
 - [[28-Reference-Technology-Stack]] - Complete tech overview
 - [[29-Reference-Edge-Cases]] - Known limitations
 - [[30-Reference-Glossary]] - Terminology and definitions
