@@ -2,7 +2,7 @@
 
 > 📘 **Source**: This wiki page contains complete information from [docs/USER-GUIDE.md](https://github.com/Mukaan17/xai-forge/blob/main/docs/USER-GUIDE.md)
 
-**Navigation**: [[Home]] > [[User Guide]] > User Guide
+**Navigation**: [[Home]] > User Guide
 
 ## Table of Contents
 
