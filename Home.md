@@ -31,7 +31,7 @@
 - [[20-Development-Setup]] - Developer environment
 - [[21-Coding-Standards]] - Code conventions
 
-### Operations
+### Operations & Deployment
 - [[22-Operations-Deployment]] - Production deployment
 - [[23-Operations-Troubleshooting]] - Common issues and solutions
 - [[24-Operations-Monitoring]] - Application monitoring
